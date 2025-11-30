@@ -1,0 +1,22 @@
+# ▶️ Usage
+
+grok ask "Summarize the news today"
+
+---
+
+# 🧠 Why Grok CLI?
+- Good for live data  
+- Super fast  
+- Very creative  
+- Internet-aware  
+
+---
+
+# 📊 Grok CLI Flowchart
+
+User → Grok CLI → xAI Gateway → Grok Model → Output
+
+
+
+
+---
