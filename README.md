@@ -1,2 +1,10 @@
-# Grok-CLI
-This is Grok CLI Repository and contains all information regards the Grok CLI agent
+# 🚀 Grok CLI – xAI Terminal Interface
+
+Grok is known for:
+- Speed  
+- Humor + edgy personality  
+- Real-time internet access  
+
+---
+
+
